@@ -10,6 +10,9 @@
 
 		<!-- masonry.css v1.0.0 -->
 		<link rel="stylesheet" type="text/css" href="css/masonry.css" />
+		
+		<!--map css-->
+		<link rel="stylesheet" href="/maps/documentation/javascript/demos/demos.css">
 
 		<!--isotope.css v1.0.0-->
 		<!--<link rel="stylesheet" type="text/css" href="css/isotope.css" />-->
@@ -41,8 +44,15 @@
 		<!--imagesLoaded v4.1.0-->
 		<script src="./js/lib/imagesloaded/imagesloaded.pkgd.min.js" type="text/javascript" charset="utf-8"></script>
 
+		<!--map api-->
+		<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBDiyWDIUlw5bH0L2Dj5Buzz1vOSV8NR2M&callback=initMap" async defer></script>
+		
 		<!--main.js v1.0.0-->
 		<script src="./js/main.js" type="text/javascript" charset="utf-8"></script>
+				
+		<!--map.js v1.0.0-->
+		<script src="./js/map.js" type="text/javascript" charset="utf-8"></script>
+		
 	</head>
 
 	<body>
@@ -59,9 +69,9 @@
 						</div>
 						<div class="form-group">
 							<select class="form-control">
-							  <option>所有菜系</option>
-							  <option>義大利菜</option>
-							  <option>家常菜</option>
+								<option>所有菜系</option>
+								<option>義大利菜</option>
+								<option>家常菜</option>
 							</select>
 						</div>
 						<div class="form-group">
@@ -85,7 +95,7 @@
 		</div>
 
 		<div class="form-group" id="map">
-			map
+			<div id="map"></div>
 		</div>
 
 		<div class="form-group text-center">
@@ -103,7 +113,7 @@
 			<p class="text-muted">
 				<h3>Hot Choice </h3></p>
 		</div>
-		
+
 		<div class="form-group" id="hot">
 			<div class="grid">
 				<div class="grid-sizer"></div>
@@ -143,33 +153,45 @@
 				<h3>Favorite food style you will like </h3></p>
 		</div>
 
+		<div class="form-group text-center">
+			<div class="button-group filter-button-group">
+				<button class="btn btn-success" data-filter="*">全部菜系</button>
+				<button class="btn btn-success" data-filter=".ch">中式菜系</button>
+				<button class="btn btn-success" data-filter=".jp">日式菜系</button>
+				<button class="btn btn-success" data-filter=".sa">東南亞菜系</button>
+				<button class="btn btn-success" data-filter=".us">美式菜系</button>
+				<button class="btn btn-success" data-filter=".it">義式菜系</button>
+				<button class="btn btn-success" data-filter=".eu">歐式菜系</button>
+			</div>
+		</div>
+
 		<div class="form-group" id="food_style">
 			<div class="food_grid">
-				<div class="grid-item">
+				<div class="grid-item ch">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/orange-tree.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item jp">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/submerged.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item us">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/look-out.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item sa">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/one-world-trade.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item it">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/drizzle.jpg" />
 				</div>
-				<div class="grid-item cat">
+				<div class="grid-item eu">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/cat-nose.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item us">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/contrail.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item ch">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/golden-hour.jpg" />
 				</div>
-				<div class="grid-item">
+				<div class="grid-item it">
 					<img src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/82/flight-formation.jpg" />
 				</div>
 			</div>
