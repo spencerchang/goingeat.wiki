@@ -1,0 +1,18 @@
+1. Order
+id
+member_id
+bistro_id
+name
+phone
+mobile
+county
+dist
+address
+pay_money
+pay_money_fee
+pay_money_ship
+pay_money_total
+pay_money_type
+pay_ship_type
+pay_status
+check_pic_status
