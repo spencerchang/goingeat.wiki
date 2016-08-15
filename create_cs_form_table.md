@@ -17,7 +17,7 @@ class CreateCsFormsTable extends Migration
             $table->bigInteger('order_id');
             $table->bigInteger('member_id');
             $table->bigInteger('bistro_id');
-            $table->enum('cs_type', ['other', 'use', 'pay','opinion','comment','refund'])->default('other');
+            $table->enum('type', ['other', 'use', 'pay','opinion','comment','refund'])->default('other');
             $table->text('content');
             $table->integer('headler_id',20)->unsigned()->default(1);
             $table->enum('status', ['new', 'open', 'handle','pend','close'])->default('new');
