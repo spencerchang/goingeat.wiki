@@ -38,6 +38,21 @@ rank
 
 4. 
 
-5. cs_form 
+5. cs_form
+id
+order_id
+member_id
+bistro_id
+cs_type
+content
+headler_id
+status
+priority
 
 6. qa
+id
+type
+question
+answer
+rank
+mark (json)
