@@ -12,6 +12,12 @@
 		<link rel="stylesheet" type="text/css" href="css/masonry.css" />
 
 		<link rel="stylesheet" type="text/css" href="css/imagesLoaded.css" />
+		
+		<link rel="stylesheet" type="text/css" href="css/lib/ion.rangeSlider/css/ion.rangeSlider.css"/>
+		
+		<link rel="stylesheet" type="text/css" href="css/lib/ion.rangeSlider/css/ion.rangeSlider.skinHTML5.css" />
+
+		<link rel="stylesheet" type="text/css" href="css/lib/datetimepicker/jquery.datetimepicker.css"/>
 
 		<!--map css-->
 		<link rel="stylesheet" href="/maps/documentation/javascript/demos/demos.css">
@@ -45,7 +51,11 @@
 
 		<!--imagesLoaded v4.1.0-->
 		<script src="./js/lib/imagesloaded/imagesloaded.pkgd.min.js" type="text/javascript" charset="utf-8"></script>
+		
+		<script src="./js/lib/ion-rangeSlider/ion.rangeSlider.min.js" type="text/javascript" charset="utf-8"></script>
 
+		<script src="./js/lib/datetimepicker/jquery.datetimepicker.full.min.js" type="text/javascript" charset="utf-8"></script>
+		
 		<!--map api-->
 		<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBDiyWDIUlw5bH0L2Dj5Buzz1vOSV8NR2M&callback=initMap" async defer></script>
 
@@ -56,6 +66,7 @@
 		<script src="./js/map.js" type="text/javascript" charset="utf-8"></script>
 
 		<script src="./js/bistro.js" type="text/javascript" charset="utf-8"></script>
+		
 	</head>
 
 	<body>
@@ -66,11 +77,11 @@
 				</div>
 
 				<div class="col-xs-3 col-sm-3 text-center">
-					<input type="text" class="form-control" placeholder="日期-起">
+					<input type="text" class="form-control datepicker" placeholder="日期-起">
 				</div>
 
 				<div class="col-xs-3 col-sm-3 text-center">
-					<input type="text" class="form-control" placeholder="日期-迄">
+					<input type="text" class="form-control datepicker" placeholder="日期-迄">
 				</div>
 
 				<div class="col-xs-3 col-sm-3 text-center">
@@ -92,7 +103,7 @@
 					<label for="exampleInputEmail1">餐點選擇</label>
 				</div>
 
-				<div class="col-xs-10 col-sm-0 text-center">
+				<div class="col-xs-9 col-sm-9 text-center">
 					<select class="form-control">
 						<option value="0">選喜歡的菜色</option>
 						<option>italy</option>
@@ -108,8 +119,8 @@
 					<label for="range-1a">價格選取</label>
 				</div>
 
-				<div class="col-xs-10 col-sm-0 text-center">
-					range_slider
+				<div class="col-xs-9 col-sm-9 text-center">
+					<input type="text" id="price_slier" name="price_slier" value="" />
 				</div>
 			</div>
 		</div>
@@ -133,13 +144,17 @@
 		<div id="image-container">
 			<div class="form-group">
 				<div class="row">
-					<li class="is-loading"><img src="//lorempixel.com/369/355/?444" /></li>
-					<li class="is-loading"><img src="//lorempixel.com/316/293/?586" /></li>
-					<li class="is-loading"><img src="//lorempixel.com/652/531/?221" /></li>
-					<li class="is-loading"><img src="//lorempixel.com/636/429/?670" /></li>
-					<li class="is-loading"><img src="//lorempixel.com/320/430/?203" /></li>
-					<li class="is-loading"><img src="//lorempixel.com/483/423/?640" /></li>
-					<li class="is-loading"><img src="//lorempixel.com/483/362/?713" /></li>
+					<div class="col-xs-1 col-sm-1"></div>
+					<div class="col-xs-10 col-sm-10">
+						<li class="is-loading"><img src="//lorempixel.com/369/355/?444" /></li>
+						<li class="is-loading"><img src="//lorempixel.com/316/293/?586" /></li>
+						<li class="is-loading"><img src="//lorempixel.com/652/531/?221" /></li>
+						<li class="is-loading"><img src="//lorempixel.com/636/429/?670" /></li>
+						<li class="is-loading"><img src="//lorempixel.com/320/430/?203" /></li>
+						<li class="is-loading"><img src="//lorempixel.com/483/423/?640" /></li>
+						<li class="is-loading"><img src="//lorempixel.com/483/362/?713" /></li>
+					</div>
+					<div class="col-xs-1 col-sm-1"></div>
 				</div>
 			</div>
 		</div>
