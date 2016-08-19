@@ -118,8 +118,18 @@
 				</div>
 				
 				<div class="col-xs-6 col-sm-6">
-					<div class="host_title">
-						<h2>Share the moment with locals / Mixed Dorms at Waya</h2>	
+					<h2 class="host_title">Share the moment with locals / Mixed Dorms at Waya</h2>
+					<div class="host_info">
+						<span>札幌市, 北海道, 日本</span>
+						<span>rank</span>
+						<span>rank_detail</span>
+					</div>
+					<div class="form-group">
+						<div class="host_icon">
+						<span>1</span>
+						<span>2</span>
+						<span>3</span>
+					</div>
 					</div>
 					
 				</div>
